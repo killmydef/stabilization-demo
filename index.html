@@ -1,71 +1,64 @@
-!DOCTYPE html
-html lang=ru
-head
-  meta charset=UTF-8
-  titleStabilization Demotitle
-  link rel=stylesheet href=style.css
-head
-body
-
-div class=top-controls
-  div class=icon id=menuToggle☰div
-  div class=icon id=reset⟳div
-  div class=icon id=record◎div
-div
-
-div class=fps id=fpsBox0 FPSdiv
-
-div class=support
-  💳 2200 7021 0579 3918br
-  Поддержать разработку
-div
-
-div class=side-menu id=sideMenu
-  h3Настройки стабилизацииh3
-
-  label
-    Интенсивность тряски
-    input id=shakeRange type=range min=0 max=10 step=0.1 value=4
-  label
-
-  label
-    Стабилизация
-    select id=stabMode
-      option value=onВключенаoption
-      option value=offВыключенаoption
-    select
-  label
-
-  label
-    Модель камеры
-    select id=cameraSel
-      optionPixel Fold Camoption
-      optioniPhone 15 Prooption
-      optionGalaxy S24 Ultraoption
-    select
-  label
-
-  label
-    Процессор
-    select id=chipSel
-      optionTensor G4option
-      optionSnapdragon 8 Gen 3option
-      optionA17 Prooption
-    select
-  label
-div
-
-div class=phone-zone
-  div class=stabilized id=phoneWrap
-    img src=phone.png id=phone
-  div
-div
-
-div class=bottom
-  div class=tag id=chipTag🔧 Tensor G4div
-  div class=tag id=camTag📷 Pixel Fold Camdiv
-div
-
-script src=script.jsscript
-body
-html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Stabilization Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top controls">
+        <div class="icon" id="menuToggle">#</div>
+        <div class="icon" id="resetO">O</div>
+        <div class="fps" id="fpsBox">0 FPS</div>
+        
+        <div>
+            <label>
+                <select id="bklSelect">
+                    <option value="on">Bklkon</option>
+                    <option value="off">Bklkoff</option>
+                </select>
+            </label>
+        </div>
+        
+        <div>
+            <label>Calibration</label>
+            <input type="range" min="0" max="10" step="0.1" value="4">
+        </div>
+        
+        <div>
+            <label>Stabilization Mode</label>
+            <select id="stbMode">
+                <option>Tips</option>
+                <option>Popup</option>
+            </select>
+        </div>
+        
+        <div>
+            <label>Phone Model</label>
+            <select id="chipSel">
+                <option>Galaxy S24 Ultra</option>
+                <option>Pixel Fold</option>
+            </select>
+        </div>
+        
+        <div>
+            <label>Processor</label>
+            <select id="chipTag">
+                <option>Tensor G4</option>
+                <option>Snapdragon 8 Gen 3</option>
+                <option>A17 Pro</option>
+            </select>
+        </div>
+    </div>
+    
+    <div class="stabilized" id="phoneWrap">
+        <img src="phone.png" id="phone">
+    </div>
+    
+    <div class="bottom">
+        <div class="tag" id="chipTagDisplay">Pixel Fold Cam</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
